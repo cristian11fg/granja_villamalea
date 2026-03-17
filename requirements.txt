@@ -1,0 +1,6 @@
+streamlit           # El motor del dashboard
+pandas              # El cerebro para limpiar y procesar datos
+openpyxl            # Para leer archivos .xlsx modernos
+plotly              # Gráficas interactivas y profesionales
+numpy               # Cálculos numéricos avanzados
+nbformat            # Requerido por Plotly para mostrar gráficos en notebooks
